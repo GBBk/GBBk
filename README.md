@@ -19,4 +19,4 @@ TypeScript · JavaScript · React · Next.js · React Native · Node.js · Expre
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/benjam%C3%ADn-bernardi) · benjaminbernardi43@gmail.com
+[LinkedIn](https://www.linkedin.com/in/benjamin-bernardi01) · benjaminbernardi43@gmail.com
